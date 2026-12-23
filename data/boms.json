@@ -1,0 +1,27 @@
+[
+  {
+    "id": "94197075-90ff-430c-8997-c75e06fd6693",
+    "product": "roti coklat",
+    "productSku": "PRD-RMC-001",
+    "reference": "BOM/RT/001",
+    "type": "Manufaktur",
+    "components": [
+      {
+        "name": "mentega",
+        "quantity": "1",
+        "cost": 5000
+      },
+      {
+        "name": "telur",
+        "quantity": "2",
+        "cost": 5000
+      },
+      {
+        "name": "tepung",
+        "quantity": "1",
+        "cost": 5000
+      }
+    ],
+    "createdAt": "2026-12-17T22:32:50.900Z"
+  }
+]

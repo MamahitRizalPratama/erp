@@ -1,0 +1,50 @@
+[
+  {
+    "id": "23d42614-fd0a-4b68-88ac-e71f0c71c223",
+    "name": "bahan baku",
+    "type": "produk",
+    "createdAt": "2026-12-17T22:22:02.726Z"
+  },
+  {
+    "id": "b03b6c73-2618-4ba4-b210-9f68997431b9",
+    "name": "coklat",
+    "type": "produk",
+    "createdAt": "2026-12-17T22:04:18.129Z"
+  },
+  {
+    "id": "f4e42db2-0998-44f1-9bbf-ab2254305ce4",
+    "name": "roti",
+    "type": "produk",
+    "createdAt": "2026-12-17T21:56:50.954Z"
+  },
+  {
+    "id": "cat-product-1",
+    "name": "Roti Manis",
+    "type": "produk",
+    "createdAt": "2024-10-01T00:00:00.000Z"
+  },
+  {
+    "id": "cat-product-2",
+    "name": "Roti Tawar",
+    "type": "produk",
+    "createdAt": "2024-10-01T00:00:00.000Z"
+  },
+  {
+    "id": "cat-product-3",
+    "name": "Roti Isi",
+    "type": "produk",
+    "createdAt": "2024-10-01T00:00:00.000Z"
+  },
+  {
+    "id": "cat-material-1",
+    "name": "Tepung & Biji-bijian",
+    "type": "bahan-baku",
+    "createdAt": "2024-10-01T00:00:00.000Z"
+  },
+  {
+    "id": "cat-material-2",
+    "name": "Pemanis & Gula",
+    "type": "bahan-baku",
+    "createdAt": "2024-10-01T00:00:00.000Z"
+  }
+]

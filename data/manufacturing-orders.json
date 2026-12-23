@@ -1,0 +1,98 @@
+[
+  {
+    "id": "7fb2beac-b924-49eb-aa63-91d2c5863e82",
+    "reference": "MO/2026/00004",
+    "product": "roti coklat",
+    "billOfMaterial": "",
+    "quantity": "100",
+    "scheduledDate": "2026-12-18T15:48",
+    "responsible": "Mitchell Admin",
+    "components": [],
+    "status": "done",
+    "createdAt": "2026-12-23T04:18:33.014Z"
+  },
+  {
+    "id": "0fbed408-5386-4b35-9fb7-05fb565b2eb3",
+    "reference": "MO/2026/00003",
+    "product": "roti coklat",
+    "billOfMaterial": "",
+    "quantity": "10",
+    "scheduledDate": "2026-12-18T15:48",
+    "responsible": "Mitchell Admin",
+    "components": [
+      {
+        "name": "mentega",
+        "quantity": "1.00",
+        "stock": 100
+      },
+      {
+        "name": "telur",
+        "quantity": "1.00",
+        "stock": 100
+      },
+      {
+        "name": "tepung",
+        "quantity": "1.00",
+        "stock": 100
+      }
+    ],
+    "status": "done",
+    "createdAt": "2026-12-23T04:13:52.914Z"
+  },
+  {
+    "id": "85b8ee08-7e30-42be-b36b-b352ce67a23c",
+    "reference": "MO/2026/00002",
+    "product": "roti coklat",
+    "billOfMaterial": "BOM/RT/001",
+    "quantity": "1.00",
+    "scheduledDate": "2026-12-25T15:48",
+    "responsible": "Mitchell Admin",
+    "components": [
+      {
+        "name": "mentega",
+        "quantity": "1.00",
+        "stock": 100
+      },
+      {
+        "name": "telur",
+        "quantity": "2.00",
+        "stock": 100
+      },
+      {
+        "name": "tepung",
+        "quantity": "1.00",
+        "stock": 100
+      }
+    ],
+    "status": "done",
+    "createdAt": "2026-12-17T22:54:17.046Z"
+  },
+  {
+    "id": "c7f7c280-6e55-4001-ac49-5f3320cd9de9",
+    "reference": "MO/2026/00001",
+    "product": "roti coklat",
+    "billOfMaterial": "BOM/RT/001",
+    "quantity": "10",
+    "scheduledDate": "2026-12-31T15:48",
+    "responsible": "Mitchell Admin",
+    "components": [
+      {
+        "name": "mentega",
+        "quantity": "10.00",
+        "stock": 100
+      },
+      {
+        "name": "telur",
+        "quantity": "20.00",
+        "stock": 100
+      },
+      {
+        "name": "tepung",
+        "quantity": "10.00",
+        "stock": 100
+      }
+    ],
+    "status": "done",
+    "createdAt": "2026-12-17T22:52:48.423Z"
+  }
+]

@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "outline": "#6d7a77", "secondary-container": "#fe932c", "error": "#ba1a1a", "on-tertiary": "#ffffff", "on-error": "#ffffff", "surface-dim": "#d8dadc", "on-secondary-fixed-variant": "#6e3900", "error-container": "#ffdad6", "on-tertiary-container": "#f3fffc", "secondary-fixed": "#ffdcc3", "primary-fixed-dim": "#6bd8cb", "on-error-container": "#93000a", "secondary-fixed-dim": "#ffb77d", "on-secondary": "#ffffff", "primary-fixed": "#89f5e7", "surface-container-highest": "#e0e3e5", "on-surface-variant": "#3d4947", "inverse-on-surface": "#eff1f3", "surface-bright": "#f7f9fb", "surface-container-low": "#f2f4f6", "surface-container-high": "#e6e8ea", "on-background": "#191c1e", "outline-variant": "#bcc9c6", "tertiary-fixed": "#9cf2e8", "on-secondary-fixed": "#2f1500", "on-secondary-container": "#663500", "on-primary-container": "#f4fffc", "surface": "#f7f9fb", "on-primary-fixed": "#00201d", "inverse-primary": "#6bd8cb", "surface-variant": "#e0e3e5", "primary": "#00685f", "surface-container-lowest": "#ffffff", "on-tertiary-fixed": "#00201d", "tertiary-fixed-dim": "#80d5cb", "surface-tint": "#006a61", "inverse-surface": "#2d3133", "background": "#f7f9fb", "secondary": "#904d00", "on-primary": "#ffffff", "tertiary": "#006860", "on-surface": "#191c1e", "on-primary-fixed-variant": "#005049", "on-tertiary-fixed-variant": "#00504a", "surface-container": "#eceef0", "tertiary-container": "#248279", "primary-container": "#008378" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-sm": "0.5rem", "space-lg": "1.5rem", "space-xs": "0.25rem", "gutter-desktop": "1.5rem", "space-xl": "2rem", "margin-tablet": "1.5rem", "gutter-tablet": "1.25rem", "margin": "1rem", "space-md": "1rem", "gutter": "1rem", "margin-desktop": "2rem" }, "fontFamily": { "label-lg": ["Inter"], "headline-xl-mobile": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "label-sm": ["Inter"], "body-sm": ["Inter"], "body-lg": ["Inter"], "headline-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "label-md": ["Inter"], "headline-xl": ["Plus Jakarta Sans"], "body-md": ["Inter"] }, "fontSize": { "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }], "headline-xl-mobile": ["26px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "headline-sm": ["16px", { "lineHeight": "24px", "fontWeight": "600" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "500" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }] } } } }</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Plus+Jakarta+Sans:wght@100..900&amp;display=swap" rel="stylesheet"/>
+
+</head><body class="bg-surface font-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-low z-50 flex flex-col pt-space-xl pb-space-xl"><div class="px-space-lg mb-space-lg flex items-center gap-space-sm"><img alt="Minimalist geometric icon of stacked inventory box and leaf sprout, symbolizing finished products and raw materials, emerald teal and amber vector mark. Design context: - Primary color: #0d9488 - Font: plusJakartaSans - Mode: light - Roundness: rounded-md . The logo should be visually consistent with these brand tokens." class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1VXAMUpSVQGY2j9kv3PGc8PPero0kR1E-2YYgru5vScDtto3pDQoOSE08mCTN82ivnX1xCXKN-0Ix0FzRtgxdsLYHmvvHe4j5R71lWy8yHL2aS5QjZwazJHOzS6n9nCibYidLAX5MZP3-nlOkR1KJfE8pyMLPrgHLYHRSJbi720uGUkhPYff7FmmpNhFUCSkv7ahso-e0P0TKIjiEfZ4SjIDYAVrcF-KH7lT_CgfGPHSSktoA8oGvA4Ns3e"/><span class="text-headline-sm font-headline-sm text-primary">ERP Inventory</span></div><nav class="flex-1 px-space-md space-y-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg"><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="dashboard" href="#"><span class="material-symbols-outlined mr-space-md text-[20px]">dashboard</span>Dashboard</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="produk" href="#"><span class="material-symbols-outlined mr-space-md text-[20px]">inventory_2</span>Produk</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="stok" href="#"><span class="material-symbols-outlined mr-space-md text-[20px]">inventory</span>Stok</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="pemasok" href="#"><span class="material-symbols-outlined mr-space-md text-[20px]">local_shipping</span>Pemasok</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="laporan" href="#"><span class="material-symbols-outlined mr-space-md text-[20px]">bar_chart</span>Laporan</a></nav></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-xl"><div class="flex items-center gap-space-md"><span class="material-symbols-outlined text-on-surface-variant cursor-pointer">search</span><input class="bg-surface-container px-space-md py-space-xs rounded-lg text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary w-80" placeholder="Cari SKU, produk, atau bahan baku..." type="text"/></div><div class="flex items-center gap-space-md"><span class="material-symbols-outlined text-on-surface-variant cursor-pointer">notifications</span><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="relative pt-16 bg-surface min-h-screen p-space-xl"><div class="flex flex-col w-full space-y-space-lg">
+<!-- Top Navigation & Stage Pipeline Header -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col xl:flex-row xl:items-center justify-between gap-space-lg">
+<div class="space-y-space-xs">
+<div class="flex items-center gap-space-xs text-label-sm font-label-sm text-outline">
+<span>PRODUKSI &amp; MANUFAKTUR</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span>MANUFACTURING ORDERS (MO)</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-primary font-semibold">MO/2024/10/0084</span>
+</div>
+<div class="flex items-center gap-space-md">
+<h1 class="text-headline-xl font-headline-xl text-on-surface tracking-tight">Formulir Manufacturing Order (MO)</h1>
+<span class="bg-primary-fixed text-on-primary-fixed px-space-sm py-0.5 rounded-full text-label-sm font-label-sm flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+          Tahap: Produce (In Progress)
+        </span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant max-w-2xl">
+        Perintah kerja pabrikasi, reservasi ketersediaan bahan baku (BOM), eksekusi proses produksi hingga pencatatan barang jadi (FG).
+      </p>
+</div>
+<!-- 4-Stage Workflow Pipeline Tracker -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 bg-surface-container-low p-space-xs rounded-xl self-start xl:self-center">
+<!-- Stage 1 -->
+<div class="flex items-center gap-2 px-space-sm py-space-xs rounded-lg bg-surface-container-lowest shadow-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div class="flex flex-col">
+<span class="text-label-sm font-label-sm text-outline">Tahap 1</span>
+<span class="text-label-md font-label-md font-semibold text-primary">Draft / ToDo</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant hidden sm:block text-[18px]">arrow_forward</span>
+<!-- Stage 2 -->
+<div class="flex items-center gap-2 px-space-sm py-space-xs rounded-lg bg-surface-container-lowest shadow-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div class="flex flex-col">
+<span class="text-label-sm font-label-sm text-outline">Tahap 2</span>
+<span class="text-label-md font-label-md font-semibold text-primary">Availability</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant hidden sm:block text-[18px]">arrow_forward</span>
+<!-- Stage 3 (Active) -->
+<div class="flex items-center gap-2 px-space-md py-space-xs rounded-lg bg-primary-container text-on-primary-container shadow-sm">
+<span class="material-symbols-outlined text-[18px] animate-spin">sync</span>
+<div class="flex flex-col">
+<span class="text-label-sm font-label-sm opacity-80">Tahap 3</span>
+<span class="text-label-md font-label-md font-bold">Produce</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant hidden sm:block text-[18px]">arrow_forward</span>
+<!-- Stage 4 -->
+<div class="flex items-center gap-2 px-space-sm py-space-xs rounded-lg text-outline">
+<span class="material-symbols-outlined text-[18px]">radio_button_unchecked</span>
+<div class="flex flex-col">
+<span class="text-label-sm font-label-sm">Tahap 4</span>
+<span class="text-label-md font-label-md">Mark as Done</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Command Actions Bar -->
+<div class="flex flex-wrap items-center justify-between gap-space-md bg-surface-container-lowest px-space-lg py-space-md rounded-xl shadow-sm">
+<div class="flex items-center gap-space-sm">
+<button class="bg-primary hover:bg-tertiary text-on-primary px-space-lg py-2.5 rounded-lg text-label-lg font-label-lg flex items-center gap-space-xs shadow-sm transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined text-[20px]">check</span>
+        Selesaikan &amp; Mark as Done
+      </button>
+<button class="bg-surface-container hover:bg-surface-container-high text-on-surface px-space-md py-2.5 rounded-lg text-label-lg font-label-lg flex items-center gap-space-xs transition-colors">
+<span class="material-symbols-outlined text-[18px]">print</span>
+        Cetak Work Order (PDF)
+      </button>
+<button class="bg-surface-container hover:bg-surface-container-high text-on-surface-variant px-space-md py-2.5 rounded-lg text-label-lg font-label-lg flex items-center gap-space-xs transition-colors">
+<span class="material-symbols-outlined text-[18px]">sync_alt</span>
+        Re-check Bahan
+      </button>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="text-error hover:bg-error-container/40 px-space-md py-2.5 rounded-lg text-label-md font-label-md flex items-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-[18px]">cancel</span>
+        Batal / Cancel MO
+      </button>
+<div class="h-6 w-px bg-surface-container"></div>
+<button class="text-outline hover:text-on-surface p-2 rounded-lg hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[20px]">more_horiz</span>
+</button>
+</div>
+</div>
+<!-- Main Content Layout (Split 8 Cols / 4 Cols) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Left Column: Specs, Tables & Routing (8 Cols) -->
+<div class="lg:col-span-8 space-y-space-lg">
+<!-- Section 1: Informasi Order & Spesifikasi Produk -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px]">precision_manufacturing</span>
+<h2 class="text-headline-sm font-headline-sm text-on-surface">Informasi Order &amp; Spesifikasi Produk</h2>
+</div>
+<span class="text-label-sm font-label-sm font-mono text-outline bg-surface-container px-2 py-0.5 rounded">REF: MO/2024/10/0084</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md pt-space-xs">
+<!-- Product Lookup Card -->
+<div class="p-space-md bg-surface-container-low rounded-xl space-y-space-xs">
+<label class="text-label-sm font-label-sm text-outline uppercase tracking-wider">Produk Target (Finished Goods)</label>
+<div class="flex items-start justify-between">
+<div>
+<p class="text-label-lg font-label-lg text-on-surface font-bold">Teh Hijau Herbal Premium 250g</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Kemasan Standing Pouch Zip (Reguler)</p>
+</div>
+<span class="material-symbols-outlined text-primary text-[22px]">open_in_new</span>
+</div>
+<div class="pt-space-xs flex items-center gap-2">
+<span class="bg-surface-container-highest text-on-surface-variant px-2 py-0.5 rounded text-label-sm font-label-sm font-mono">SKU: FG-THH-250</span>
+<span class="text-primary font-label-sm text-label-sm flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">receipt_long</span> BOM/2024/001 (v2.1)
+              </span>
+</div>
+</div>
+<!-- Quantity to Produce -->
+<div class="p-space-md bg-surface-container-low rounded-xl space-y-space-xs">
+<label class="text-label-sm font-label-sm text-outline uppercase tracking-wider">Kuantitas Produksi (Target Batch)</label>
+<div class="flex items-baseline gap-2">
+<span class="text-headline-lg font-headline-lg text-primary font-bold">500.00</span>
+<span class="text-body-md font-body-md text-on-surface-variant font-medium">Pcs (Standing Pouch)</span>
+</div>
+<div class="w-full bg-surface-container rounded-full h-1.5 overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 65%;"></div>
+</div>
+<p class="text-label-sm font-label-sm text-outline">Progres batch saat ini: 325 / 500 Pcs selesai diproses</p>
+</div>
+<!-- Production Schedule Details -->
+<div class="space-y-space-xs">
+<label class="text-label-sm font-label-sm text-outline">Tanggal Rencana Mulai</label>
+<div class="flex items-center gap-space-sm bg-surface-container-low p-2.5 rounded-lg text-body-md font-body-md text-on-surface">
+<span class="material-symbols-outlined text-outline text-[18px]">calendar_today</span>
+<span>24 Okt 2024, 08:00 WIB</span>
+</div>
+</div>
+<!-- Deadline -->
+<div class="space-y-space-xs">
+<label class="text-label-sm font-label-sm text-outline">Tenggat Waktu (Target Selesai)</label>
+<div class="flex items-center gap-space-sm bg-surface-container-low p-2.5 rounded-lg text-body-md font-body-md text-on-surface">
+<span class="material-symbols-outlined text-secondary-container text-[18px]">event_busy</span>
+<span>25 Okt 2024, 17:00 WIB</span>
+</div>
+</div>
+<!-- Responsible Officer -->
+<div class="space-y-space-xs">
+<label class="text-label-sm font-label-sm text-outline">Penanggung Jawab (PIC)</label>
+<div class="flex items-center gap-space-sm bg-surface-container-low p-2.5 rounded-lg text-body-md font-body-md text-on-surface">
+<div class="w-6 h-6 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center text-label-sm font-bold">BS</div>
+<span class="font-medium">Budi Santoso (Supervisor Lt. 2)</span>
+</div>
+</div>
+<!-- Plant Location -->
+<div class="space-y-space-xs">
+<label class="text-label-sm font-label-sm text-outline">Pabrik &amp; Fasilitas</label>
+<div class="flex items-center gap-space-sm bg-surface-container-low p-2.5 rounded-lg text-body-md font-body-md text-on-surface">
+<span class="material-symbols-outlined text-outline text-[18px]">factory</span>
+<span class="truncate">PT Minimalist Herbal Nusantara - Pabrik Bandung</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 2: Tabbed Detail Area - Components Table -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px]">inventory</span>
+<h2 class="text-headline-sm font-headline-sm text-on-surface">Komponen &amp; Reservasi Bahan Baku (BOM)</h2>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Kebutuhan alokasi bahan baku dari persediaan gudang aktif</p>
+</div>
+<!-- Highlight pill -->
+<div class="flex items-center gap-1.5 px-space-md py-1.5 rounded-full bg-primary-fixed/50 text-on-primary-fixed text-label-sm font-label-sm self-start sm:self-auto font-medium">
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">verified</span>
+            Semua Bahan Siap (100% Reserved)
+          </div>
+</div>
+<!-- Inventory Reservation Table -->
+<div class="overflow-x-auto rounded-xl">
+<table class="w-full text-left text-body-sm font-body-sm">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant text-label-sm font-label-sm uppercase">
+<th class="py-space-sm px-space-md rounded-l-lg">Bahan Baku &amp; SKU</th>
+<th class="py-space-sm px-space-md text-right">To Consume</th>
+<th class="py-space-sm px-space-md text-right">Tersedia di Gudang</th>
+<th class="py-space-sm px-space-md text-center">Status Alokasi</th>
+<th class="py-space-sm px-space-md text-right rounded-r-lg">Terpakai (Real)</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container">
+<!-- Item 1 -->
+<tr class="hover:bg-surface-bright transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">eco</span>
+</div>
+<div>
+<p class="font-label-lg font-label-lg text-on-surface">Daun Teh Hijau Pilihan (Grade A)</p>
+<p class="text-label-sm font-label-sm font-mono text-outline">SKU: BB-TEA-01</p>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md text-right font-semibold text-on-surface">10,000 gr</td>
+<td class="py-space-md px-space-md text-right text-on-surface-variant">45,000 gr</td>
+<td class="py-space-md px-space-md text-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-label-sm font-label-sm bg-primary-fixed text-on-primary-fixed">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span> Ter-reservasi (100%)
+                  </span>
+</td>
+<td class="py-space-md px-space-md text-right font-mono font-semibold text-primary">10,000 gr</td>
+</tr>
+<!-- Item 2 -->
+<tr class="hover:bg-surface-bright transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">grain</span>
+</div>
+<div>
+<p class="font-label-lg font-label-lg text-on-surface">Ekstrak Lemon Alami Bubuk</p>
+<p class="text-label-sm font-label-sm font-mono text-outline">SKU: BB-LEM-04</p>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md text-right font-semibold text-on-surface">2,000 gr</td>
+<td class="py-space-md px-space-md text-right text-on-surface-variant">12,800 gr</td>
+<td class="py-space-md px-space-md text-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-label-sm font-label-sm bg-primary-fixed text-on-primary-fixed">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span> Ter-reservasi (100%)
+                  </span>
+</td>
+<td class="py-space-md px-space-md text-right font-mono font-semibold text-primary">2,000 gr</td>
+</tr>
+<!-- Item 3 -->
+<tr class="hover:bg-surface-bright transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">water_drop</span>
+</div>
+<div>
+<p class="font-label-lg font-label-lg text-on-surface">Pemanis Madu Murni Organik</p>
+<p class="text-label-sm font-label-sm font-mono text-outline">SKU: BB-HON-02</p>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md text-right font-semibold text-on-surface">2,500 ml</td>
+<td class="py-space-md px-space-md text-right text-on-surface-variant">28,000 ml</td>
+<td class="py-space-md px-space-md text-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-label-sm font-label-sm bg-primary-fixed text-on-primary-fixed">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span> Ter-reservasi (100%)
+                  </span>
+</td>
+<td class="py-space-md px-space-md text-right font-mono font-semibold text-primary">1,250 ml</td>
+</tr>
+<!-- Item 4 -->
+<tr class="hover:bg-surface-bright transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[20px]">package_2</span>
+</div>
+<div>
+<p class="font-label-lg font-label-lg text-on-surface">Kemasan Standing Pouch Zip 250g</p>
+<p class="text-label-sm font-label-sm font-mono text-outline">SKU: PK-POU-25</p>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md text-right font-semibold text-on-surface">500 pcs</td>
+<td class="py-space-md px-space-md text-right text-on-surface-variant">820 pcs</td>
+<td class="py-space-md px-space-md text-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-label-sm font-label-sm bg-primary-fixed text-on-primary-fixed">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span> Ter-reservasi (100%)
+                  </span>
+</td>
+<td class="py-space-md px-space-md text-right font-mono font-semibold text-outline">0 pcs</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="flex items-center justify-between p-space-md bg-surface-container-low rounded-xl">
+<div class="flex items-center gap-space-sm text-body-sm font-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-[20px]">lock</span>
+<span>Semua bahan baku telah di-lock &amp; dikurangi dari alokasi pesanan lain.</span>
+</div>
+<button class="text-primary text-label-sm font-label-sm font-semibold hover:underline">Kelola Penyesuaian Bahan</button>
+</div>
+</div>
+<!-- Section 3: Work Orders / Routing & Work Centers -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px]">alt_route</span>
+<h2 class="text-headline-sm font-headline-sm text-on-surface">Tahapan Pengerjaan &amp; Work Orders (Routing)</h2>
+</div>
+<span class="text-label-sm font-label-sm text-outline">3 Rute Terjadwal</span>
+</div>
+<div class="space-y-space-sm">
+<!-- Work Order 1 -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col md:flex-row md:items-center justify-between gap-space-md transition-all hover:bg-surface-container">
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed text-on-primary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">check</span>
+</div>
+<div class="space-y-0.5">
+<div class="flex items-center gap-2">
+<span class="text-label-md font-label-md font-mono text-outline">WO-001</span>
+<p class="text-label-lg font-label-lg font-bold text-on-surface">Ekstraksi &amp; Infusi Teh</p>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Work Center: <span class="font-semibold text-on-surface">Ekstraktor Mesin A-01</span> â€¢ PIC: Operator 1 (Agus)</p>
+</div>
+</div>
+<div class="flex items-center gap-space-md self-end md:self-center">
+<div class="text-right">
+<p class="text-label-sm font-label-sm text-outline">Durasi Selesai</p>
+<p class="text-label-md font-label-md font-semibold text-on-surface">1.5 Jam</p>
+</div>
+<span class="px-space-md py-1 rounded-full text-label-sm font-label-sm bg-surface-container-highest text-on-surface font-semibold">
+                Selesai
+              </span>
+</div>
+</div>
+<!-- Work Order 2 -->
+<div class="p-space-md rounded-xl bg-surface-container-low ring-1 ring-primary/20 flex flex-col md:flex-row md:items-center justify-between gap-space-md transition-all hover:bg-surface-container">
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px] animate-spin">rotate_right</span>
+</div>
+<div class="space-y-0.5">
+<div class="flex items-center gap-2">
+<span class="text-label-md font-label-md font-mono text-primary font-semibold">WO-002</span>
+<p class="text-label-lg font-label-lg font-bold text-on-surface">Pencampuran Madu &amp; Lemon</p>
+<span class="bg-secondary-fixed text-on-secondary-fixed px-1.5 py-0.2 rounded text-[10px] font-bold">LIVE</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Work Center: <span class="font-semibold text-on-surface">High-Shear Mixer M-02</span> â€¢ PIC: Operator 2 (Rahmat)</p>
+</div>
+</div>
+<div class="flex items-center gap-space-md self-end md:self-center">
+<div class="text-right">
+<p class="text-label-sm font-label-sm text-outline">Est. Sisa Waktu</p>
+<p class="text-label-md font-label-md font-semibold text-primary">~40 Menit</p>
+</div>
+<span class="px-space-md py-1 rounded-full text-label-sm font-label-sm bg-primary-container text-on-primary-container font-semibold animate-pulse">
+                Sedang Berjalan
+              </span>
+</div>
+</div>
+<!-- Work Order 3 -->
+<div class="p-space-md rounded-xl bg-surface-container-low opacity-75 flex flex-col md:flex-row md:items-center justify-between gap-space-md transition-all hover:opacity-100">
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest text-outline flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">hourglass_empty</span>
+</div>
+<div class="space-y-0.5">
+<div class="flex items-center gap-2">
+<span class="text-label-md font-label-md font-mono text-outline">WO-003</span>
+<p class="text-label-lg font-label-lg font-bold text-on-surface">Pengemasan &amp; Sealing Pouch</p>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Work Center: <span class="font-semibold text-on-surface">Packaging Line P-01</span> â€¢ PIC: Tim Packing (Shift Siang)</p>
+</div>
+</div>
+<div class="flex items-center gap-space-md self-end md:self-center">
+<div class="text-right">
+<p class="text-label-sm font-label-sm text-outline">Estimasi Durasi</p>
+<p class="text-label-md font-label-md font-semibold text-outline">2.0 Jam</p>
+</div>
+<span class="px-space-md py-1 rounded-full text-label-sm font-label-sm bg-surface-container text-outline font-semibold">
+                Menunggu Giliran
+              </span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Cost Estimations & Timeline Log (4 Cols) -->
+<div class="lg:col-span-4 space-y-space-lg">
+<!-- Real-time Cost Estimation Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[22px]">payments</span>
+<h2 class="text-headline-sm font-headline-sm text-on-surface">Kalkulasi Biaya Pabrikasi</h2>
+</div>
+<span class="text-label-sm font-label-sm text-outline">HPP Real-time</span>
+</div>
+<div class="space-y-space-sm pt-space-xs">
+<div class="flex justify-between items-center text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Biaya Material (BOM)</span>
+<span class="font-mono font-medium text-on-surface">Rp 3.242.000</span>
+</div>
+<div class="flex justify-between items-center text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Biaya Tenaga Kerja (Labor)</span>
+<span class="font-mono font-medium text-on-surface">Rp 325.000</span>
+</div>
+<div class="flex justify-between items-center text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Overhead Mesin &amp; Energi</span>
+<span class="font-mono font-medium text-on-surface">Rp 123.000</span>
+</div>
+<div class="h-px bg-surface-container my-space-xs"></div>
+<div class="flex justify-between items-baseline pt-space-xs">
+<div>
+<p class="text-label-sm font-label-sm text-outline uppercase tracking-wide">Total Estimasi HPP Batch</p>
+<p class="text-label-sm font-label-sm text-primary font-semibold">500 Pcs Target Unit</p>
+</div>
+<div class="text-right">
+<span class="text-headline-sm font-headline-sm font-bold text-on-surface">Rp 3.690.000</span>
+<p class="text-label-sm font-label-sm text-outline font-mono">Rp 7.380 / pcs</p>
+</div>
+</div>
+</div>
+<div class="p-space-sm bg-surface-container-low rounded-lg text-label-sm font-label-sm text-outline flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">info</span>
+<span>Variansi margin aktual diperbarui otomatis saat Work Order diselesaikan.</span>
+</div>
+</div>
+<!-- Batch Quality & Production Metrics Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md">
+<h3 class="text-headline-sm font-headline-sm text-on-surface flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px]">analytics</span>
+          Indikator Batch &amp; QC
+        </h3>
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="bg-surface-container-low p-space-md rounded-xl text-center space-y-1">
+<p class="text-label-sm font-label-sm text-outline">Tingkat Efisiensi</p>
+<p class="text-headline-sm font-headline-sm font-bold text-primary">98.4%</p>
+<span class="text-label-sm font-label-sm text-outline-variant">+1.2% dari target</span>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl text-center space-y-1">
+<p class="text-label-sm font-label-sm text-outline">Defect Scrap Rate</p>
+<p class="text-headline-sm font-headline-sm font-bold text-on-surface">0.2%</p>
+<span class="text-label-sm font-label-sm text-primary">Di bawah batas</span>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low space-y-2">
+<div class="flex items-center justify-between text-label-sm font-label-sm">
+<span class="text-on-surface-variant font-medium">QC Sampling Checkpoint</span>
+<span class="text-primary font-semibold">Lolos Uji Kadar Air</span>
+</div>
+<div class="flex items-center gap-2 text-label-sm font-label-sm text-outline">
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Uji Organoleptik &amp; Kadar Air (4.2%) Terpenuhi</span>
+</div>
+</div>
+</div>
+<!-- Log Aktivitas & Jejak Status -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center justify-between">
+<h3 class="text-headline-sm font-headline-sm text-on-surface flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-outline text-[20px]">history</span>
+            Log Aktivitas MO
+          </h3>
+<span class="text-label-sm font-label-sm text-outline">Hari ini</span>
+</div>
+<div class="relative pl-6 space-y-space-md before:absolute before:left-2 before:top-2 before:bottom-2 before:w-0.5 before:bg-surface-container">
+<!-- Step 1 -->
+<div class="relative">
+<span class="absolute -left-6 top-0.5 w-3.5 h-3.5 rounded-full bg-primary flex items-center justify-center">
+<span class="w-1.5 h-1.5 rounded-full bg-surface-container-lowest"></span>
+</span>
+<div class="flex items-baseline justify-between">
+<p class="text-label-md font-label-md font-semibold text-on-surface">Order Dibuat (Draft)</p>
+<span class="text-label-sm font-label-sm text-outline font-mono">08:00</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">MO diterbitkan otomatis via perencanaan MPS oleh sistem.</p>
+</div>
+<!-- Step 2 -->
+<div class="relative">
+<span class="absolute -left-6 top-0.5 w-3.5 h-3.5 rounded-full bg-primary flex items-center justify-center">
+<span class="w-1.5 h-1.5 rounded-full bg-surface-container-lowest"></span>
+</span>
+<div class="flex items-baseline justify-between">
+<p class="text-label-md font-label-md font-semibold text-on-surface">Check Availability Sukses</p>
+<span class="text-label-sm font-label-sm text-outline font-mono">08:15</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Bahan baku 100% dialokasikan dan dipindahkan ke area staging lantai 2.</p>
+</div>
+<!-- Step 3 -->
+<div class="relative">
+<span class="absolute -left-6 top-0.5 w-3.5 h-3.5 rounded-full bg-secondary-container flex items-center justify-center animate-pulse">
+<span class="w-1.5 h-1.5 rounded-full bg-surface-container-lowest"></span>
+</span>
+<div class="flex items-baseline justify-between">
+<p class="text-label-md font-label-md font-semibold text-primary">Status: Produce</p>
+<span class="text-label-sm font-label-sm text-outline font-mono">09:00</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Work Order 001 dimulai oleh Operator Agus di Work Center A-01.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Floating Shortcut Bar for Mobile / Quick Action Dock -->
+<div class="lg:hidden sticky bottom-4 z-30 bg-surface-container-lowest/95 backdrop-blur-md p-space-md rounded-xl shadow-lg border border-surface-container flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-label-sm font-label-sm text-outline">MO/2024/10/0084</span>
+<span class="text-label-md font-label-md font-bold text-primary">Produce (65%)</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="bg-primary text-on-primary px-space-md py-2 rounded-lg text-label-md font-label-md">
+        Mark as Done
+      </button>
+</div>
+</div>
+</div></main></div>
+</body></html>
